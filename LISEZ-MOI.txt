@@ -1,0 +1,16 @@
+MA PROGRESSION - VERSION 3
+
+1. Décompresser le ZIP dans un nouveau dossier.
+2. Dans Visual Studio Code : File > Open Folder… puis choisir ce dossier.
+3. Ouvrir index.html et lancer Live Server avec Go Live.
+4. Utiliser de préférence la même adresse locale que pour la V2 afin de récupérer automatiquement les données V2.
+
+NOUVEAUTÉS V3
+- Suppression d’une mesure de poids depuis la fenêtre Poids actuel.
+- Bouton Retirer de la séance pour effacer un appareil saisi par erreur.
+- Champs personnalisables pour chaque appareil.
+- Valeurs, mois et échelle variable sur les graphiques.
+
+IMPORTANT
+Exporter une sauvegarde JSON avant de remplacer une ancienne version.
+La V3 réutilise automatiquement les données V2 stockées dans le même navigateur et à la même adresse.
